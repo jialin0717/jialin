@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103c38">
+  <title>YBM 서비스 시연 영상</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; min-height: 100vh; background: #f5f6f2; color: #17372f; font: 16px/1.5 system-ui, -apple-system, sans-serif }
+    main { width: min(1120px, 100%); margin: auto; padding: clamp(20px, 5vw, 56px) clamp(16px, 3vw, 36px) }
+    h1 { margin: 0 0 16px; font-size: clamp(22px, 3.4vw, 35px); letter-spacing: -.045em }
+    video { display: block; width: 100%; aspect-ratio: 16/9; background: #102522; border-radius: 6px }
+    footer { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 13px 0; color: #4f635c; font-size: 14px }
+    a { color: #075e52; text-underline-offset: 3px }
+    a:focus-visible, video:focus-visible { outline: 3px solid #13806b; outline-offset: 3px }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>YBM 서비스 시연 영상</h1>
+    <video aria-label="소비자 서비스와 기업 운영·감독 화면 사용 영상" controls autoplay muted playsinline preload="auto">
+      <source src="./ybm-otc.mp4" type="video/mp4">
+      <a href="./ybm-otc.mp4">영상 파일 직접 열기</a>
+    </video>
+    <footer><span>소비자 서비스 · 기업 운영 및 감독</span><a href="./ybm-otc.mp4">영상 파일 직접 열기</a></footer>
+  </main>
+</body>
+</html>
